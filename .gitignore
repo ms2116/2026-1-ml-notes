@@ -1,5 +1,6 @@
 .DS_Store
 node_modules
+**/node_modules/
 public
 prof
 tsconfig.tsbuildinfo
@@ -10,6 +11,15 @@ private/
 replit.nix
 quartz/cli/tui/dist/
 
-# Quartz v5 plugins: install-plugins로 매 빌드마다 fresh download
-.quartz/plugins/
-.quartz/lib/
+# Quartz v5 plugins: heavy assets/source/maps만 제외, dist 포함
+.quartz/**/src/
+.quartz/**/test/
+.quartz/**/coverage/
+.quartz/**/*.map
+.quartz/**/tsconfig*
+.quartz/**/tsup.config*
+.quartz/**/vitest.config*
+
+# quartz-themes: 무거운 theme JSON과 대형 bundle 제외 (사용 안 함)
+.quartz/plugins/quartz-themes/dist/themes/
+.quartz/plugins/quartz-themes/index.js.map

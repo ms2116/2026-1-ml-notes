@@ -13,7 +13,7 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
-    "build": "npm run install-plugins && node patch-mermaid.mjs && npx quartz build && node fix-images.mjs",
+    "build": "node patch-mermaid.mjs && npx quartz build && node fix-images.mjs",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",
