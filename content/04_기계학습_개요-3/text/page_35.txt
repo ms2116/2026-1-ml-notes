@@ -1,0 +1,7 @@
+오차 분석
+• Bias-variance trade-off
+– 모델 복잡도 측면에서
+• Underfitting은 모델 복잡도를 높여서 해결
+• Overfitting은 모델 복잡도를 낮춰서 해결
+→ 편향과 분산은 모델 복잡도 따라 trade-off 관계에 있음
+35

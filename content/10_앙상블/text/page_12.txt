@@ -1,0 +1,14 @@
+앙상블
+• 앙상블 방법 – 데이터 샘플링 기반
+– 배깅(Bagging) - (Bootstrap aggregating)
+• 샘플링된 복수의 데이터셋으로 모델을 학습시키고 결과를 집계하는 방법
+– 학습 데이터 선별 시 중복을 허용 – 복원추출
+– 각각의 모델은 전체 데이터 중 일부 데이터만으로 학습됨
+• 같은 구조의 모델이 서로 다른 데이터로 학습
+12
+Train set
+Train set 1
+Train set 2
+Model1
+Model2
+Aggregating

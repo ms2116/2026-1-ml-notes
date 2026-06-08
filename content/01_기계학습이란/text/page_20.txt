@@ -1,0 +1,5 @@
+신경망
+• 인공신경망(ANN, Artificial Neural Network)
+– 인간의 뉴런 구조를 본떠 만든 기계학습 모델
+20
+뉴런과 퍼셉트론 비교 https://compmath.korea.ac.kr/appmath2021/Perceptron.html

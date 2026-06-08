@@ -1,0 +1,4 @@
+서포트 벡터 머신
+• 서포트 벡터 머신 (support vector machine : SVM)
+– 데이터를 잘 나눌 수 있는 결정 경계란?
+4

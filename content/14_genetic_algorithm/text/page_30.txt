@@ -1,0 +1,9 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 장단점
+• 단점
+– 전문가 의존도가 높음
+» 하이퍼파라미터(hyperparameter)가 많음
+• 한 세대 염색체 수, 선택/교차/변이 방법 등을 선택
+• 각 유전자의 탐색 범위
+30

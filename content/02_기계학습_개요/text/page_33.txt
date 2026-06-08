@@ -1,0 +1,7 @@
+기계학습 구성요소
+• 신용카드 승인 예제 – Perceptron
+– 목적 함수(objective function)
+• 최소화 또는 최대화 하고 싶어하는 함수
+– 모델의 학습을 위한 함수
+• 손실 함수(loss function)라고도 함
+33

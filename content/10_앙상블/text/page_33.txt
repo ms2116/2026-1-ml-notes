@@ -1,0 +1,10 @@
+앙상블
+• BaggingClassifier
+– 주요 파라미터
+• max_features
+– 학습에 사용할 특성의 개수
+• bootstrap
+– True: bagging / False: pasting
+• oob_score
+– oob 평가 적용 여부 (default: False)
+33

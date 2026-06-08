@@ -1,0 +1,10 @@
+기계학습 구성요소
+• 기계학습 구성요소
+– Hypothesis set ℋ
+• 𝑔가 존재할 수 있는 모든 경우의 집합
+– Learning algorithm 𝒜
+• Hypothesis set에서 최적의 𝑔를 찾기 위한 방법
+– 학습 모델(learning model)
+• Hypothesis set + Learning algorithm
+• 즉, 어떤 모델을 선택하는지에 따라 ℋ 와 𝒜 결정
+22

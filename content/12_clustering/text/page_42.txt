@@ -1,0 +1,4 @@
+클러스터링
+• 계층적 클러스터링 (Hierarchical clustering)
+– 병합적 계층적 클러스터링 학습 과정
+42

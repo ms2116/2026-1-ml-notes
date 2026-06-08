@@ -1,0 +1,7 @@
+비지도 학습
+• 비지도 학습 (Unsupervised learning)
+– Clustering
+• 비슷한 특징을 가진 데이터를 묶어 데이터를 분류하는 알고리즘
+– Feature가 표현된 공간(feature space/latent space)에서 거리를 사용
+• Ex. 동전 군집
+7

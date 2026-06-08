@@ -1,0 +1,13 @@
+의사결정트리
+• DecisionTreeClassifier
+– Scikit-learn에서 제공하는 분류 문제를 위한 결정 트리 모델
+– 주요 파라미터
+• criterion
+– Impurity 측정 방법 (default: ‘gini’)
+• max_depth
+– 트리의 최대 깊이 (default: None)
+• min_samples_split
+– 분할을 위한 최소 보유 데이터 수 (default: 2)
+• max_leaf_nodes
+– 최대 leaf node 수 (default: None)
+30

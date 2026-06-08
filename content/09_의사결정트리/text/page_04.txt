@@ -1,0 +1,14 @@
+의사결정트리
+• 의사결정트리 (Decision tree)
+– 규칙과 규칙에 의한 분류를 시각화 하면 트리(tree)구조가 됨
+4
+날 수 있나요?
+닭 펭귄
+철새인가요? 깃털이 있나요?
+True False
+True False
+까치 비둘기
+True False
+Root Node
+Internal Node
+Leaf Node

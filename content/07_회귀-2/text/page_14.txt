@@ -1,0 +1,9 @@
+경사 하강법
+• Epoch/Batch size/Iteration 관계
+– Epoch
+• 전체 데이터 대해 모델이 한 번씩 학습을 완료한 것
+– Batch size
+• 파라미터가 업데이트되는 한번의 학습에 사용되는 데이터의 양
+– Iteration
+• Batch size 단위로 학습할 때, 전체 데이터를 학습하는데 필요한 반복 수
+14

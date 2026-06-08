@@ -1,0 +1,10 @@
+서포트 벡터 머신
+• SVC
+– 주요 파라미터
+• kernel
+– 사용할 커널 종류
+» linear, poly, rbf, sigmoid 등 제공
+» Default: rbf
+• C
+– 오차 가중치
+34

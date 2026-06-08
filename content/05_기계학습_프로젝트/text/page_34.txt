@@ -1,0 +1,6 @@
+데이터 분석 및 시각화
+• 데이터 분석
+– .corr()
+• median_income이 주택가격(median_house_value)과 관계성이 가장 높음
+• 인구수/가구수/total_bedrooms는 주택가격과 관계성이 낮음
+34

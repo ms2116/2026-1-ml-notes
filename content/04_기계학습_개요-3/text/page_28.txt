@@ -1,0 +1,4 @@
+오차 분석
+• Overfitting
+– In sample error는 감소하지만 Out of error는 오히려 증가하는 문제
+28

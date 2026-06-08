@@ -1,0 +1,10 @@
+i.i.d. condition
+• i.i.d. condition (independent identically distributed condition)
+– 독립 항등 분포
+– 기계학습에 적용하기 가장 이상적인 형태의 데이터 구성
+– Independent
+• 무작위로 뽑은 구슬이 빨간 구슬이 나올 확률은 다른 사건에 영향을 받지 않음
+– 독립사건
+– Identically
+• 모든 표본이 같은 확률분포에서 생성
+11

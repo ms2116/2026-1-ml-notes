@@ -1,0 +1,17 @@
+기계학습
+• 전통적 프로그래밍 vs. 기계학습
+– 전통적 프로그래밍
+• Data + Rules → Output
+– 기계학습
+• Data + Output → Model(Rules)
+• Model + Data → Prediction(Output)
+3
+Traditional
+Programming
+Data
+Rules
+Output
+Machine Learning
+Data
+Output
+Model

@@ -1,0 +1,10 @@
+성능 평가 방법
+• 지도 학습의 성능 평가 방법
+– ROC-AUC
+• ROC(Receiver Operating Characteristic) Curve
+24
+ROC Curve
+1
+1
+TPR
+FPR

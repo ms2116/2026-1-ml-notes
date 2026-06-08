@@ -1,0 +1,11 @@
+클러스터링
+• DBSCAN
+– 주요 파라미터
+• eps
+– 포인트를 중심으로 두는 주변 반경의 크기
+• min_samples
+– eps 범위 내 포함돼야하는 기준 개수
+• metric
+– 거리 측정 방법
+» euclidean, manhattan, cosine, …
+49

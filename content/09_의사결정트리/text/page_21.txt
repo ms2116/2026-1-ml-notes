@@ -1,0 +1,21 @@
+의사결정트리
+• Information gain을 아래 예제에 적용한다면?
+21
+Play? Entropy 계산
+(전체 entropy: 0.940) Yes No
+Outlook
+Sunny 2 3 0.971
+Overcast 4 0 0.0 → 0.694
+Rain 3 2 0.971
+Temperature
+Hot 2 2 1.0
+Mild 4 2 0.918 → 0.911
+Cool 3 1 0.811
+Humidity
+High 3 4 0.985
+→ 0.788
+Normal 6 1 0.592
+Wind
+Strong 3 3 1.0
+→ 0.892
+Weak 6 2 0.811

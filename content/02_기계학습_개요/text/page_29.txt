@@ -1,0 +1,9 @@
+기계학습 구성요소
+• 신용카드 승인 예제 – Perceptron
+– Perceptron의 목적
+• 데이터로부터 최적의 w를 결정
+– Perceptron의 가정
+• 입력 데이터를 직선을 통해 나눌 수 있다
+– Perceptron learning algorithm
+• 한번에 데이터 하나로 학습하는 점진적 알고리즘
+29

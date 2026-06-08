@@ -1,0 +1,9 @@
+앙상블
+• 앙상블 방법 – 데이터 샘플링 기반
+– 배깅 vs. 페이스팅
+16
+Training set
+배깅(bagging) 페이스팅(pasting)
+Training set 1
+Training set 2
+Training set 3

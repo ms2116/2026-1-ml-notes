@@ -1,0 +1,10 @@
+서포트 벡터 머신
+• SVM의 다중 클래스(multi-class) 문제 적용
+– 계층적 접근
+• 클래스를 계층적으로 그룹화
+• 그룹 단위 분류 후 그룹 내 세부 클래스 간의 분류 진행
+33
+A B C D E F G H
+SVM1
+SVM2 SVM5
+SVM3 SVM4 SVM6 SVM7

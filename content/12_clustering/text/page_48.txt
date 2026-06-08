@@ -1,0 +1,11 @@
+클러스터링
+• KMeans
+– 주요 파라미터
+• n_clusters
+– 클러스터 개수
+• init
+– 초기 중심점 선택 알고리즘
+» Default: k-means++
+• n_init
+– K-Means 클러스터링 반복 횟수
+48

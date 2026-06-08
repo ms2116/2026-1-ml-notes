@@ -1,0 +1,9 @@
+데이터 정제
+• 특성 스케일링 (feature scaling)
+– 대부분 기계학습 방법은 각 특성들의 가지고 있는 값의 차이가 크면 잘 학습
+하지 못함
+• 값이 큰 특성에 치우친 학습을 하게 됨
+– 스케일링 방법
+1. 정규화(normalization) – ex. min-max scaling
+2. 표준화(standardization)
+41

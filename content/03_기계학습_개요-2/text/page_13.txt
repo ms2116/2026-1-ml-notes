@@ -1,0 +1,15 @@
+성능 평가 방법
+• 지도 학습의 성능 평가 방법
+– 정확도(accuracy)
+• 가장 직관적으로 모델의 성능을 나타낼 수 있는 평가 지표
+• 전체 데이터 중 정답을 맞춘 데이터의 비율
+– 𝑎𝑐𝑐 =
+𝑇𝑃+𝑇𝑁
+𝑇𝑃+𝐹𝑁+𝐹𝑃+𝑇𝑁
+13
+True False
+True True Positive (TP) False Positive (FP)
+False False Negative (FN) True Negative (TN)
+실제 정답
+분류
+결과

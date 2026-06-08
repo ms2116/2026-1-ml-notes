@@ -1,0 +1,11 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 선택 (selection)
+• 룰렛 휠 (roulette wheel)
+– 단점
+» 유전자별 적합도 차이가 큰 경우 좋은 염색체로 선택이 집중 될 수 있음
+→ 다양성 문제 발생
+→ 선택 압력 (selection pressure)
+– 적합도가 높은 염색체가 다음 세대에 선택될 비율의 정도
+– 선택 압력이 높다는 것은 적합도 평가가 높은 염색체가 선택될 확률이 높다는 뜻
+17

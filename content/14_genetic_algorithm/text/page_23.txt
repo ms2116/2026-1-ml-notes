@@ -1,0 +1,9 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 교차 (crossover)
+• 일점 교차 (one point crossover)
+– 염색체의 한 점을 기준으로 교차하는 방식
+23
+1.5 0.2 -2.1 -0.1 1.1
+0.1 -0.4 -0.8 1.5 -0.2
+1.5 0.2 -2.1 1.5 -0.2

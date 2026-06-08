@@ -1,0 +1,7 @@
+준지도 학습
+• 준지도 학습(Semi-supervised learning)
+– 준지도 학습 방법 예
+• Pseudo labeling
+– Unlabeled data 중 일부를 지도 학습된 모델을 이용하여 임시 정답 배정
+– 다음 학습 시 임시 정답이 배정된 데이터를 포함하여 학습
+11

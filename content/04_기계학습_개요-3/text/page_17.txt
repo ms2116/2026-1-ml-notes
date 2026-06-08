@@ -1,0 +1,14 @@
+오차 측정
+• 오차(error)는 어떻게 결정할 것인가?
+– 권한 확인 문제의 경우 권한이 있음/없음 두 가지로 분류할 수 있음
+– 두가지 잘못 분류된 경우가 존재
+• 권한이 있지만 없다고 판단하는 경우 – false negative
+• 권한이 없지만 있다고 판단하는 경우 – false positive
+– 같은 문제여도 상황에 따라 오차 측정을 다르게 적용 할 수 있음
+17
+True False
+True True Positive (TP) False Positive (FP)
+False False Negative (FN) True Negative (TN)
+실제 정답
+분류
+결과

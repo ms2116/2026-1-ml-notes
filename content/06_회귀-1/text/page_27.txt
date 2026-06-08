@@ -1,0 +1,6 @@
+학습 파이프라인
+• Pipeline/make_pipeline
+– 기계학습의 여러 단계를 하나의 프로세스로 묶어 처리
+– 각각의 단계를 따로 정의/호출할 필요가 없어 간결한 코드 작성 가능
+• from sklearn.pipeline import Pipeline, make_pipeline
+27

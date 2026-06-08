@@ -1,0 +1,8 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 선택 (selection)
+• 적합도 평가 결과를 기준으로 교차에 사용될 유전자를 선택
+• 선택 연산 시 고려사항
+– 최적 해가 빨리 찾을 수 있는 우수한 유전자 선택
+– 지역 해(local minimum)에 빠지지 않는 유전자 다양성 고려
+12

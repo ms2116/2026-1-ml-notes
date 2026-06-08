@@ -1,0 +1,7 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 적합도 평가 (fitness evaluation)
+• 유전자에 표현된 정보를 기반으로 적합도를 계산하는 연산
+• Expert가 유전자 정보로 문제 해결 정도를 평가할 수 있는 수식을 세워야 함
+– 목적 함수로 생각할 수 있음
+11

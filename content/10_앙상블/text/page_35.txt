@@ -1,0 +1,8 @@
+앙상블
+• AdaBoostClassifier
+– 주요 파라미터
+• estimator
+• n_estimators
+• learning_rate
+– 순차적으로 오류 값을 보정할 때 적용하는 계수
+35

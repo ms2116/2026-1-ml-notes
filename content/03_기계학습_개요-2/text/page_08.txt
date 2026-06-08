@@ -1,0 +1,7 @@
+비지도 학습
+• Classification vs. Clustering
+– 잘 학습된 clustering은 classification과 같은 결과가 나올 수 있음
+• 하지만 같은 방법을 다시 돌리면 다른 결과가 나올 수 있음
+– Classification은 정해진 정답을 맞추는 문제
+• ‘1센트: 0, 5센트: 1, 10센트: 2, 25센트: 3‘과 같이 정답이 정해져 있음
+8

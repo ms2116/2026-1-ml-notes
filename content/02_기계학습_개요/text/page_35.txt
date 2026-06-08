@@ -1,0 +1,8 @@
+기계학습 구성요소
+• 신용카드 승인 예제 – Perceptron
+– perceptron의 목적 함수 𝐽 𝑤
+• 𝐽 𝑤 = 𝑦 − sigmoid wT
+x
+2
+– PLA와 비교했을 때 달라진 것은 무엇일까?
+35

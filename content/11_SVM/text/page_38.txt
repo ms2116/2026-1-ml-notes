@@ -1,0 +1,11 @@
+서포트 벡터 머신
+• GridSearchCV
+– 지정한 하이퍼파라미터 후보들의 모든 조합에 대한 성능 검증 후, 최적의 하
+이퍼파라미터 조합을 찾아주는 도구
+– 주요 파라미터
+• cv
+– K-fold cross validation의 k값
+• scoring
+– 모델 평가 지표
+» ‘accuracy’, ‘f1’, ‘neg_mean_squared_error’, 등
+38

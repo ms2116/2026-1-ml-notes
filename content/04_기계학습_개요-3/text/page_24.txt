@@ -1,0 +1,7 @@
+노이즈 타겟
+• Target function → Target distribution
+– Target function – 𝑦 = 𝑓 𝑥
+• 입력 𝑥에 대해 𝑦를 출력하는 함수 𝑓
+– Target distribution – 𝑃 𝑦|𝑥
+• 입력이 𝑥일 때 𝑦가 출력될 확률
+24

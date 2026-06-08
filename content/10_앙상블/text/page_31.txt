@@ -1,0 +1,8 @@
+앙상블
+• VotingClassifier
+– 주요 파라미터
+• estimators
+– 모델 리스트 – (‘name’, model) 튜플의 리스트
+• voting
+– 보팅 방식 – soft/hard (default: ‘hard’)
+31

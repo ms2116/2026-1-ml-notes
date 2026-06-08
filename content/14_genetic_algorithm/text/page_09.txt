@@ -1,0 +1,15 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정
+• 초기화 (initialization)
+• 적합도 평가 (fitness evaluation)
+• 선택 (selection)
+• 교차 (crossover)
+• 돌연변이 (mutation)
+• 개체군 교체 (population replacement)
+9
+반복
+개체군 교체
+초기화 적합도 평가
+돌연변이 교차
+선택

@@ -1,0 +1,8 @@
+차원 축소
+• 차원 축소 (dimensionality reduction)
+– Feature extraction
+• 기존 feature와 다른 새로운 feature를 생성
+– Ex. 원본 데이터의 특성 ‘[키, 몸무게]’로 체질량 지수(BMI)를 계산해 사용하는 경우
+• 기존 고차원의 정보를 저차원으로 압축시켜 추출하는 것
+– ???
+7

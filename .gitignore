@@ -1,0 +1,24 @@
+.DS_Store
+node_modules
+public
+prof
+tsconfig.tsbuildinfo
+.obsidian
+.quartz-cache
+private/
+.replit
+replit.nix
+quartz/cli/tui/dist/
+
+# Quartz v5 plugins: dist/ 만 포함하고 무거운 dev 파일은 제외
+.quartz/**/node_modules/
+.quartz/**/test/
+.quartz/**/coverage/
+.quartz/**/src/
+.quartz/**/*.map
+.quartz/**/tsconfig*
+.quartz/**/tsup.config*
+.quartz/**/vitest.config*
+
+# 사용하지 않는 무거운 plugin (config에서 disabled)
+.quartz/plugins/quartz-themes/

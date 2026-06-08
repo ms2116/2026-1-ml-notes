@@ -1,0 +1,6 @@
+규제
+• 규제 (penalty/regularization)
+– 엘라스틱넷 (Elastic Net)
+• L1 규제와 L2 규제를 함께 적용한 모델
+• 라쏘와 릿지의 장점을 결합
+24

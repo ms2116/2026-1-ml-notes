@@ -1,0 +1,12 @@
+기계학습
+• 기계학습의 적용 – 추천 시스템
+8
+viewer
+movie
+Likes comedy?
+Likes action?
+Prefers blockbusters? Like handsome actor?
+Prefers blockbusters?
+Action content
+Comedy content
+Lead actor handsome?

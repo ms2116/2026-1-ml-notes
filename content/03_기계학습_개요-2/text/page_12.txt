@@ -1,0 +1,10 @@
+강화 학습
+• 강화 학습(Reinforcement learning)
+– 시행착오를 통해 주어진 환경(environment)에서 최대 보상(reward)을 얻을
+수 있도록 학습하는 기계 학습 방법
+• 행동의 주체자(agent)는 행동(action)에 따른 보상을 얻음
+• 같은 행동을 해도 주체자가 얻는 보상은 환경(environment)과 현재 상태(state)에 따라 다
+를 수 있음
+• https://youtu.be/BPCAP7DHLYw?t=17
+• https://www.youtube.com/watch?v=kopoLzvh5jY
+12

@@ -1,0 +1,12 @@
+클러스터링
+• DBSCAN
+– 단점
+• Hyperparameter로 클러스터 개수는 필요 없지만 epsilon과 minPts 필요
+• Hyperparameter에 따른 결과
+– epsilon
+» epsilon이 너무 작은 경우
+» epsilon이 너무 큰 경우
+– minPts
+» minPts가 너무 작은 경우
+» minPts가 너무 큰 경우
+34

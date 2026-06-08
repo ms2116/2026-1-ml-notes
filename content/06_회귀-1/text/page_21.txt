@@ -1,0 +1,9 @@
+선형 회귀
+• LinearRegression
+– Scikit-learn에서 제공하는 선형 회귀 모델
+– 다중 선형 회귀에서도 동일하게 사용 가능
+• from sklearn.linear_model import LinearRegression
+• .fit() – 학습
+• .predict – 추론
+• .coef_ – weight / .intercept_ – bias
+21

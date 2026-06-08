@@ -1,0 +1,10 @@
+앙상블
+• BaggingClassifier
+– 주요 파라미터
+• estimator
+– Bagging 적용 모델
+• n_estimators
+– 앙상블 구성 모델 수
+• max_samples
+– 학습에 사용되는 하위 데이터 수 (샘플된 데이터 수)
+32

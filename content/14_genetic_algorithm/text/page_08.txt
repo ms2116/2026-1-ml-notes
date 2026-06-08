@@ -1,0 +1,9 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 용어 및 개념
+• 자손 (offspring)
+– 특정 세대에 존재했던 유전자들로부터 생성된 유전자
+• 적합도 (fitness)
+– 목적 함수(objective function)에 의해 계산된 각 유전자별 평가값
+– 문제에 대해 유전자가 얼마나 적합한지를 나타냄
+8

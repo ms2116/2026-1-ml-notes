@@ -1,0 +1,6 @@
+오차 분석
+• 이상적인 학습인 경우
+– 모델이 반복적으로 데이터를 학습하기 때문에 In sample error 감소
+• Out of sample error는 In sample error과 같이 항상 감소할까?
+– In sample error를 0으로 수렴시키면 Out of error는 오히려 증가할 수 있음
+27

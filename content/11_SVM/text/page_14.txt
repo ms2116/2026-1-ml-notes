@@ -1,0 +1,8 @@
+서포트 벡터 머신
+• 서포트 벡터 머신 (support vector machine : SVM)
+– Soft margin SVM
+• 이상치를 허용하는 SVM
+• 이상치를 허용함으로써 hard margin보다 넓은 margin을 유지할 수 있음
+– 일반화 성능 향상
+– 단, 이상치 허용 기준이 높아지면 성능 저하가 발생할 수 있음
+14

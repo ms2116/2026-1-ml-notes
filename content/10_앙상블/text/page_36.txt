@@ -1,0 +1,8 @@
+앙상블
+• GradientBoostingClassifier
+– scikit-learing의 GradientBoosting은 결정 트리를 기반으로 함
+– 주요 파라미터
+• max_depth
+• n_estimators
+• learning_rate
+36

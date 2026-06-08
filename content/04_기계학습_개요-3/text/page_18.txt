@@ -1,0 +1,15 @@
+오차 측정
+• 오차(error)는 어떻게 결정할 것인가?
+– 신용카드 승인의 경우
+• 자격이 없는 사람을 회원으로 오분류 하는 경우 (false positive) 문제가 되는가?
+– 큰 문제가 되지 않음
+• 자격이 있는 사람을 오분류 하는 경우 (false negative) 문제가 되는가?
+– 오분류가 반복된다면 고객의 기분이 매우 상할 수 있음
+• False negative에 대한 문제가 더 큼
+18
+True False
+True True Positive (TP) False Positive (FP)
+False False Negative (FN) True Negative (TN)
+실제 정답
+분류
+결과

@@ -1,0 +1,9 @@
+앙상블
+• RandomForestClassifier
+– 주요 파라미터
+• max_depth
+• n_estimators
+• max_features
+• bootstrap
+• oob_score
+34

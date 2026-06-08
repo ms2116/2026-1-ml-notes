@@ -1,0 +1,4 @@
+데이터 정제
+• 특성 스케일링 (feature scaling)
+– scikit-learn에서 제공하는 MinMaxScaler/StandardScaler 사용
+44

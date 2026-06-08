@@ -1,0 +1,13 @@
+성능 평가 방법
+• 지도 학습의 성능 평가 방법
+– 정밀도와 재현율의 관계
+• 두 평가 지표는 trade-off 관계에 있음
+• Ex. Threshold를 높이는 경우
+– 이전의 precision과 recall은 각각 0.53(=40/75), 0.8(=40/50)
+16
+True False
+True TP (40) FP (35)
+False FN (10) TN (15)
+실제 정답
+분류
+결과

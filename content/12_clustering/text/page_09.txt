@@ -1,0 +1,7 @@
+클러스터링
+• K-평균 클러스터링 (k-means clustering)
+– 학습 과정
+• 초기화 (initialization)
+• 할당 (assignment)
+• 갱신 (update)
+9

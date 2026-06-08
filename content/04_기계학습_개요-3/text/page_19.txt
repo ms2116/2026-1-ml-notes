@@ -1,0 +1,15 @@
+오차 측정
+• 오차(error)는 어떻게 결정할 것인가?
+– 국정원 보안 확인의 경우
+• 자격이 없는 사람을 요원으로 오분류 하는 경우 (false positive) 문제가 되는가?
+– 심각한 정보 유출 문제를 초래할 수 있음
+• 자격이 있는 요원을 오분류 하는 경우 (false negative) 문제가 되는가?
+– 요원의 불만이 있겠지만, 큰 문제가 되지 않음
+• False positive에 대한 문제가 더 큼
+19
+True False
+True True Positive (TP) False Positive (FP)
+False False Negative (FN) True Negative (TN)
+실제 정답
+분류
+결과

@@ -1,0 +1,17 @@
+서포트 벡터 머신
+• 서포트 벡터 머신 (support vector machine : SVM)
+– Soft margin SVM
+• Objective function
+–
+– C – 오차 가중치(Penalty parameter)
+» C가 클수록 hard margin에 가까워 짐
+17
+min
+1
+2
+𝑤 2
+2 + 𝐶෍
+𝑖=1
+𝑚
+𝜉𝑖
+subject to 𝑦𝑖 𝑤T𝑥𝑖 + 𝑏 ≥ 1 − 𝜉𝑖

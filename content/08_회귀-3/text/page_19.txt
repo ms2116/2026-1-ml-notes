@@ -1,0 +1,11 @@
+로지스틱/소프트맥스 회귀
+• LogisticRegression
+– Scikit-learn에서 제공하는 로지스틱 회귀 모델
+– 주요 파라미터
+• max_iter
+• penalty
+• C
+– 규제 강도의 역수
+• multi_class
+– 다중 분류 문제에 대해 정의하는 파라미터 (default: ‘auto’)
+19

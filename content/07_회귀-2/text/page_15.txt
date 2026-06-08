@@ -1,0 +1,11 @@
+경사 하강법
+• SGDRegressor
+– Scikit-learn에서 제공하는 확률적 경사 하강법 모델
+– 사용 방법은 LinearRegression과 동일
+– 주요 파라미터
+• max_iter : 학습 반복 횟수 (epoch 수)
+• tol : 학습 중단 시점 (early stopping)
+– 한 epoch에서 loss가 tol 미만으로 감소하는 경우 학습 중단
+• eta0: 
+– Learning rate
+15

@@ -1,0 +1,4 @@
+차원 축소
+• LLE (locally linear embedding)
+– 지역 선형 임베딩을 이용한 스위스롤 차원 축소
+23

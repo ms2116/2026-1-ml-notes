@@ -1,0 +1,11 @@
+서포트 벡터 머신
+• SVM의 목적 함수와 최적화 – hard margin 기준으로
+– Primal problem
+• 라그랑주 승수법 적용 전 최적화 문제
+• Primal variable
+– 라그랑주 승수법 적용 전 최적화 문제에서 찾고자 하는 변수 → 𝑤, 𝑏
+– Dual problem
+• 라그랑주 승수법을 사용해 변환된 문제
+• Dual variable
+– 라그랑주 승수법에 의해 통합 식에서 추가된 변수 → 𝛼
+20

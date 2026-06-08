@@ -1,0 +1,8 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 선택 (selection)
+• 토너먼트 (tournament) – 방법 1.
+– 전체 유전자 중 𝑘개의 유전자 무작위 선택
+– 선택된 𝑘개 유전자 중 적합도 평가가 높은 유전자를 선별
+→ 𝑘가 클수록 선택 압력이 높아짐
+20

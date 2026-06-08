@@ -1,0 +1,19 @@
+성능 평가 방법
+• 지도 학습의 성능 평가 방법
+– 정밀도 (Precision)
+• 모델이 True라고 분류한 것 중에서 실제 True인 것의 비율
+– 𝑝𝑟𝑒𝑐𝑖𝑠𝑖𝑜𝑛 =
+TP
+TP+FP
+– 재현율 (Recall)
+• 실제 True인 것 중에서 모델이 True라고 예측한 것의 비율
+– 𝑟𝑒𝑐𝑎𝑙𝑙 =
+TP
+TP+FN
+15
+True False
+True True Positive (TP) False Positive (FP)
+False False Negative (FN) True Negative (TN)
+실제 정답
+분류
+결과

@@ -1,0 +1,9 @@
+i.i.d. condition
+• i.i.d. condition (independent identically distributed condition)
+– Ex. 주사위 던지기
+• Independent
+– 처음 던진 주사위가 어떤 숫자가 나와도, 두번째 던진 주사위의 값에 영향을 주지 않음
+» 첫 숫자가 1이 나와도 두번째도 1이 나올 수 있음
+• Identically
+– 주사위를 던졌을 때, 항상 모든 숫자가 동등한 확률로 나올 수 있음
+12

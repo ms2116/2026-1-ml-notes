@@ -1,0 +1,9 @@
+인공지능
+• 인공지능(AI, Artificial Intelligence)의 시작
+– 1956년 Dartmouth Conference에서 John McCarthy를 중심으로 인공지능
+(Artificial Intelligence) 용어를 사용
+• Dartmouth Conference을 공식적인 AI 연구의 시발점으로 보는 견해가 많음
+– 인공지능 연구의 토대는 1950년 전후로 시작
+• Alan Turing의 ‘Computing Machinery and Intelligence’
+– Turing test 제안
+5

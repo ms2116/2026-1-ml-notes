@@ -1,0 +1,20 @@
+의사결정트리
+• 최적의 결정 조건을 찾는 방법
+– 어떤 것을 기준으로 먼저 분류해야 최적의 결정 트리가 만들어질까?
+8
+Play?
+Yes No
+Outlook
+Sunny 2 3
+Overcast 4 0
+Rain 3 2
+Temperature
+Hot 2 2
+Mild 4 2
+Cool 3 1
+Humidity
+High 3 4
+Normal 6 1
+Wind
+Strong 3 3
+Weak 6 2

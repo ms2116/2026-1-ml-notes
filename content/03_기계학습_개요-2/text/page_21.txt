@@ -1,0 +1,7 @@
+데이터 불균형
+• 데이터 불균형 완화 방법
+– Undersampling 방법
+• Tomek Links
+– 클래스 간의 경계 근처에 있는 다수 클래스 데이터를 제거
+» 명확한 결정 경계(decision boundary) 학습을 유도할 수 있음
+21

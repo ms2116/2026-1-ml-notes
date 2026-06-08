@@ -1,0 +1,7 @@
+규제
+• Ridge / Lasso
+– Scikit-learn에서 제공하는 규제가 포함된 선형 회귀 모델
+– 사용 방법은 LinearRegression과 동일
+– 주요 파라미터
+• alpha : 규제항의 반영 비율
+32

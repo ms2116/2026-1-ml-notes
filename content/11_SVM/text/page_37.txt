@@ -1,0 +1,12 @@
+서포트 벡터 머신
+• GridSearchCV
+– 지정한 하이퍼파라미터 후보들의 모든 조합에 대한 성능 검증 후, 최적의 하
+이퍼파라미터 조합을 찾아주는 도구
+– 주요 파라미터
+• estimator
+– 학습시킬 scikit-learn의 알고리즘 모델
+» SVC, RandomForestClassifier 등
+• param_grid
+– 튜닝할 하이퍼파라미터 명칭과 후보 값들을 담은 딕셔너리
+» {'C': [0.1, 1, 10], 'kernel': ['rbf', 'linear']}
+37

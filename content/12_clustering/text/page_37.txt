@@ -1,0 +1,10 @@
+클러스터링
+• 계층적 클러스터링 (Hierarchical clustering)
+– 계층적 클러스터링의 두 가지 방식
+• 병합적 계층적 클러스터링 (Agglomerative Hierarchical Clustering)
+– 각 데이터 포인트를 개별적인 클러스터로 시작
+– 가장 비슷한(인접한) 두 클러스터를 합치면서 클러스터를 구성
+• 분할적 계층적 클러스터링 (Divisive Hierarchical Clustering)
+– 모든 데이터 포인트를 하나의 클러스터로 시작
+– 클러스터를 분할하면서 클러스터를 형성
+37

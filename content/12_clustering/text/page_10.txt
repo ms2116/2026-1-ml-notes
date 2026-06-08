@@ -1,0 +1,8 @@
+클러스터링
+• K-평균 클러스터링 (k-means clustering)
+– 학습 과정 – 초기화 (initialization)
+• 클러스터의 개수와 초기 클러스터 중심을 결정
+• 클러스터의 개수
+– 사람이 결정하는 hyperparameter
+– 데이터의 특성과 문제 목적에 따라 결정
+10

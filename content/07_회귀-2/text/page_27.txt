@@ -1,0 +1,4 @@
+규제
+• 규제 (penalty/regularization)
+– 그림으로 보는 규제별 특징
+27

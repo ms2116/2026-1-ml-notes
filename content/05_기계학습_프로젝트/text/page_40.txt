@@ -1,0 +1,4 @@
+데이터 정제
+• 범주형 데이터 처리
+– scikit-learn에서 제공하는 OneHotEncoder 사용
+40

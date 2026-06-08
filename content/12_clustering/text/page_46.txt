@@ -1,0 +1,7 @@
+클러스터링
+• 성능 평가 방법
+– 자카드 지수 (Jaccard index)
+• 두 집합의 유사도를 이용한 평가 방법
+• 정답(target)을 이용한 외부 평가(external evaluation) 방법
+– 엘보 방법, 실루엣 분석은 내부 평가(internal evaluation) 방법
+46

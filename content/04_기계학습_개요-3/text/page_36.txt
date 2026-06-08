@@ -1,0 +1,4 @@
+오차 분석
+• Bias-variance trade-off
+– 편향과 분산은 모델 복잡도 따라 trade-off 관계에 있음
+36

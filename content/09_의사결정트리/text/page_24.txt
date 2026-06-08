@@ -1,0 +1,11 @@
+의사결정트리
+• sklearn/CART의 분할 방식
+– 범주형 데이터 인코딩 방식에 따라 달라짐
+– One-hot encoding
+• Outlook_Sunny/Outlook_Overcast/Outlook_Rain 각각 따로 지니 불순도 계산
+– 분할 전 전체: 0.459, Sunny: 0.48 / Overcast: 0.0 / Rain: 4.8
+– Label encoding
+• Sunny/Overcast/Rain을 0/1/2로 매핑 후, threshold 계산
+– 인접한 값 사이 중간값이 threshold 후보 → 0.5, 1.5가 threshold 후보
+– 분할 전 전체: 0.459, threshold 0.5: 0.357 / threshold 1.5: 0.394
+24

@@ -1,0 +1,7 @@
+서포트 벡터 머신
+• 서포트 벡터 머신 (support vector machine : SVM)
+– Soft margin SVM
+• 슬랙(slack) 변수 𝜉𝑖 도입
+– 슬랙 변수
+» 데이터 𝑥𝑖가 결정 경계를 침범 및 잘못 분류된 정도를 나타내는 변수
+15

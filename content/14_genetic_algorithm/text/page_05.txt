@@ -1,0 +1,7 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 용어 및 개념
+• 염색체 (chromosome)
+– 생물학적으로는 유전 물질을 담고 있는 하나의 집합
+– 유전 알고리즘에는 하나의 해를 표현
+5

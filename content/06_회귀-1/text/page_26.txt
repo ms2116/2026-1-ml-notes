@@ -1,0 +1,8 @@
+다항 회귀
+• PolynomialFeatures
+– Scikit-learn에서 제공하는 함수
+– 데이터를 다항식 형태로 변경
+– 주요 파라미터
+• degree: 차수를 조절
+• include_bias: True인 경우 0차항 값을 1로 추가
+26

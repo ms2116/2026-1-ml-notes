@@ -1,0 +1,11 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 선택 (selection)
+• 토너먼트 (tournament) – 방법 2.
+– 2
+𝑛개의 염색체 선택
+– 2
+𝑛개의 염색체 중 두 염색체 선택 후 난수 발생
+» 난수가 threshold 보다 작은 경우 둘 중 적합도 평가 결과가 좋은 염색체를 선택
+» 난수가 threshold 보다 큰 경우 둘 중 적합도 평가 결과가 나쁜 염색체를 선택
+21

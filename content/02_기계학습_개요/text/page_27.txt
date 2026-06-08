@@ -1,0 +1,12 @@
+기계학습 구성요소
+• 신용카드 승인 예제 – Perceptron
+– Threshold를 기준으로 승인/거부 분류
+• 𝑤1𝑥1 + 𝑤2𝑥2 > threshold → 승인{1}
+• 𝑤1𝑥1 + 𝑤2𝑥2 < threshold → 거부{-1}
+• ℎ 𝑥 = sign 𝑤1𝑥1 + 𝑤2𝑥2 − threshold = sign 𝑤1𝑥1 + 𝑤2𝑥2 + 𝑤0
+– threshold → 𝑤0 → 𝑏
+• ℎ(𝑥)를 단순화 → ℎ(𝑥) = sign σ𝑖=0
+2 𝑤𝑖𝑥𝑖 = sign wT
+x
+27
+sign function

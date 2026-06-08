@@ -1,0 +1,9 @@
+기계학습 구성요소
+• 기계학습 구성요소
+– X = ℝ𝑑 → input space
+• Input이 표현되는 좌표 공간
+• 𝑑 → 입력 데이터의 크기(dimension)
+– 입력 x ∈ 𝑋 ∶ x = 𝑥1, 𝑥2, 𝑥3, … , 𝑥𝑑
+– 𝑦 = −1, +1 → output space
+• 출력 결과가 2개인 이진 분류(binary classification/decision)
+17

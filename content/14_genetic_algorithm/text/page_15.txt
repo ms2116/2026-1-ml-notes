@@ -1,0 +1,13 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 선택 (selection)
+• 룰렛 휠 (roulette wheel)
+– 적합도가 높을수록 부모 해로 선택 확률 높아지는 방식
+» 𝑃𝑖 =
+𝑓𝑖
+σ𝑗=1
+𝑁 𝑓𝑗
+• 𝑓𝑖
+: 유전자 𝑖의 적합도
+• 𝑁: 전체 유전자 수
+15

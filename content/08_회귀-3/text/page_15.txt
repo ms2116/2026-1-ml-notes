@@ -1,0 +1,7 @@
+소프트맥스 회귀
+• Binary vs. Multi-class vs. Multi-label Classification
+15
+구분 의미 예시 출력
+Binary classification 두 클래스 중 하나 승인/거부 하나의 확률
+Multi-class classification 여러 클래스(k개) 중 하나 숫자 0~9 K개 확률 합 1
+Multi-label classification 여러 클래스(k개) 중 n개 이미지 태그 각 클래스별 독립 확률

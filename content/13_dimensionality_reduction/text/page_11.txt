@@ -1,0 +1,9 @@
+차원 축소
+• PCA (principal component analysis)
+– 주성분분석 – 과정
+• 데이터 전처리 – 표준화(Standardization) 또는 평균 중심화(Mean centering)
+• 공분산 행렬 계산
+• 고유값/고유벡터 계산
+• 고유값을 기준으로 고유벡터 선택
+• 선택된 고유벡터에 투영
+11

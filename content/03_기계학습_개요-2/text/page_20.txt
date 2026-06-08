@@ -1,0 +1,6 @@
+데이터 불균형
+• 데이터 불균형 완화 방법
+– Undersampling vs. Oversampling
+• Undersampling: 다수 클래스의 데이터 수를 줄여 소수 클래스에 맞추는 방법
+• Oversampling: 소스 클래스의 데이터 수를 늘려 다수 클래스에 맞추는 방법
+20

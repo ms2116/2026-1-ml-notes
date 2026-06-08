@@ -1,0 +1,12 @@
+서포트 벡터 머신
+• 서포트 벡터 머신 (support vector machine : SVM)
+– Hard margin SVM
+• Objective function
+–
+13
+min
+1
+2
+𝑤 2
+2
+subject to 𝑦𝑖 𝑤T𝑥𝑖 + 𝑏 ≥ 1

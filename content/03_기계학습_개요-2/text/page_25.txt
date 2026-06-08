@@ -1,0 +1,11 @@
+성능 평가 방법
+• 지도 학습의 성능 평가 방법
+– ROC-AUC(Area Under the Curve)
+• ROC 곡선 아래의 면적
+– 면적이 1에 가까울수록 좋은 모델
+25
+1
+1
+TPR
+FPR
+ROC-AUC

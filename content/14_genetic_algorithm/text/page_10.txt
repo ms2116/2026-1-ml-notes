@@ -1,0 +1,6 @@
+Genetic Algorithm
+• 유전 알고리즘 (genetic algorithm)
+– 유전 알고리즘 탐색 과정 – 초기화 (initialization)
+• 실험에 사용할 유전자를 초기화 하는 단계
+• 무작위 값으로 채워진 유전자를 세대 수 만큼 생성
+10
